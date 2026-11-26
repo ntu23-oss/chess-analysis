@@ -1,0 +1,4 @@
+games/
+moves.csv
+__pycache__/
+.pytest_cache/

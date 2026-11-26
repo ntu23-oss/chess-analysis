@@ -1,0 +1,4 @@
+chess>=1.10
+pandas
+tabulate
+pytest

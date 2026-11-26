@@ -101,3 +101,13 @@ def test_report_runs_end_to_end(tmp_path, monkeypatch):
     report = (tmp_path / "REPORT.md").read_text()
     assert "By phase" in report and "Openings" in report
     assert (tmp_path / "puzzles.csv").exists()
+
+
+def test_game_id_and_opening_family():
+    cc = {"Site": "Chess.com", "Link": "https://www.chess.com/game/live/123",
+          "ECOUrl": "https://www.chess.com/openings/Sicilian-Defense-Bowdler-Attack-2...Nc6"}
+    assert coach.game_id(cc) == "https://www.chess.com/game/live/123"
+    assert coach.opening_family(cc) == "Sicilian Defense Bowdler"
+    li = {"Site": "https://lichess.org/abc", "Opening": "Sicilian Defense: Bowdler Attack"}
+    assert coach.game_id(li) == "https://lichess.org/abc"
+    assert coach.opening_family(li) == "Sicilian Defense"

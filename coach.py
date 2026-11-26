@@ -60,6 +60,31 @@ def clock_seconds(comment: str) -> float | None:
     return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else None
 
 
+def game_id(h) -> str:
+    """Chess.com sets Site to "Chess.com" on every game; its Link header is unique."""
+    if h.get("Link"):
+        return h["Link"]
+    site = h.get("Site", "")
+    if site.startswith("http"):
+        return site
+    return "|".join(h.get(k, "") for k in ("Date", "UTCTime", "White", "Black"))
+
+
+def opening_family(h) -> str:
+    """Lichess: 'Sicilian Defense: Bowdler Attack' -> 'Sicilian Defense'.
+    Chess.com: '.../openings/Sicilian-Defense-Bowdler-Attack-2...Nc6' -> 'Sicilian Defense Bowdler Attack'."""
+    name = h.get("Opening", "")
+    if name:
+        return name.split(":")[0].strip()
+    url = h.get("ECOUrl", "")
+    words = []
+    for w in url.rsplit("/", 1)[-1].split("-"):
+        if any(ch.isdigit() for ch in w) or "." in w:
+            break
+        words.append(w)
+    return " ".join(words[:3]) or h.get("ECO", "")
+
+
 def base_seconds(time_control: str) -> float | None:
     """'600+5' -> 600. Correspondence and unknown -> None."""
     m = re.match(r"(\d+)", time_control or "")
@@ -107,10 +132,10 @@ def analyze_game(game, me: set[str], ev, platform: str) -> list[dict]:
             drop = win_chance(before) - win_chance(-after)   # after is from the opponent's view
             clk = clock_seconds(node.comment)
             rows.append({
-                "platform": platform, "game": h.get("Site", ""), "date": h.get("UTCDate", h.get("Date", "")),
+                "platform": platform, "game": game_id(h), "date": h.get("UTCDate", h.get("Date", "")),
                 "time_control": h.get("TimeControl", ""), "color": "white" if my_color else "black",
                 "result": h.get("Result", ""), "eco": h.get("ECO", ""),
-                "opening": h.get("Opening", "") or h.get("ECOUrl", "").rsplit("/", 1)[-1].replace("-", " "),
+                "opening": opening_family(h),
                 "move_no": fullmove, "phase": ph, "move": san, "best": best_san,
                 "eval_before": before, "win_drop": round(max(drop, 0.0), 4),
                 "quality": classify(drop), "clock_s": clk,

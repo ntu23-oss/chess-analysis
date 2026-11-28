@@ -1,0 +1,51 @@
+fen,move,best,win_drop,phase,opening,game
+4Rbk1/1p4pp/p1n2p2/8/P7/1P3BqP/1BPr2P1/7K b - - 5 27,Rxc2,Kf7,1.9648,middlegame,Sicilian Defense Old,https://www.chess.com/game/live/173990052472
+4rk2/pp4RR/3p2pn/6N1/8/2N3b1/PPP3P1/7K w - - 7 28,Rxg6,Nce4,1.9378,middlegame,Scotch Game,https://www.chess.com/game/live/186618684752
+5rrk/1p1R4/p5p1/4p1q1/1PP5/3R2B1/P3n1K1/1Q6 w - - 3 48,Rd1,Qh1+,1.9082,middlegame,Pirc Defense,https://www.chess.com/game/live/185249546734
+r4rk1/pQ2qppn/2n1b3/4p3/8/2P1PNB1/PP3PPP/2KR3R b - - 0 16,Na5,Qxb7,1.8577,middlegame,Indian Game,https://www.chess.com/game/live/185776997728
+5rk1/5pp1/p7/1p3r2/2pq2Q1/P4B1P/2bB2K1/5R2 w - - 0 35,Bh6,Qxd4,1.8084,middlegame,Scotch,https://www.chess.com/game/live/184877104764
+1r3rk1/p1p1Qp2/2bp3p/5Ppq/4P3/6R1/PPP5/1K4R1 w - - 2 26,f6,Rxg5+,1.8039,middlegame,Scotch,https://www.chess.com/game/live/184522218184
+r3r1k1/4pp2/pq1p1bb1/1p5p/7P/1B4Q1/PPP3P1/3R1R1K b - - 1 25,Bxb2,d5,1.8002,middlegame,Sicilian Defense Open,https://www.chess.com/game/live/184424088800
+r1bqkbnr/1pp2n1p/p5p1/3p3B/3P4/4PQ2/PPP3PP/RNB2RK1 b kq - 2 10,Ng5,Nf6,1.7673,opening,Birds Opening Dutch,https://www.chess.com/game/live/185794376662
+r3r1k1/4pp1p/pq1p1bb1/1p6/6QP/1B6/PPP3P1/3R1R1K b - - 2 24,h5,Qc5,1.7476,middlegame,Sicilian Defense Open,https://www.chess.com/game/live/184424088800
+4kr1b/3p1r1p/p1b1p3/1p2p1QN/1P2P3/1BP2PR1/P4qPK/3R4 w - - 5 33,Qd8+,Bxe6,1.7468,middlegame,Sicilian Defense,https://lichess.org/game/W3Aogqts
+2r5/1bnr2pk/p5Np/BpRnpP2/3PB3/PQ2q3/1P5P/6RK w - - 6 29,Nxe5,Qxe3,1.7257,middlegame,Caro Kann Defense,https://www.chess.com/game/live/184225197904
+3r4/pp4kp/8/2R4q/3Pp1n1/1BP5/PP2QrPP/R5K1 w - - 0 24,Qxf2,Rxh5,1.7123,middlegame,Petrovs Defense Three,https://www.chess.com/game/live/187101517434
+r2qkb1r/pp2pppp/5n2/2p1N3/2B3b1/8/PPPP2PP/RNBQ1RK1 b kq - 0 8,Bxd1,Qd4+,1.7119,opening,Sicilian Defense McDonnell,https://www.chess.com/game/live/184974315228
+r3k2r/1Q1b1pp1/3Pp2p/P1pp4/8/P1P1P2P/5PP1/qN2KB1R b Kkq - 0 17,Rxa5,O-O,1.6961,middlegame,Indian Game,https://www.chess.com/game/live/174348662280
+4r2k/7P/p1pq1pQP/3p4/1pnP4/P6N/1PP1NP2/2K5 b - - 0 26,bxa3,Qf8,1.6686,middlegame,Grob Opening,https://www.chess.com/game/live/185558178644
+3r3r/1pp1kppp/1b2p3/pP2P1Q1/2q5/2N2P2/P4P1P/2R1K2R b K - 3 21,Kf8,Kd7,1.6604,middlegame,Alekhine Defense,https://lichess.org/game/rjE0T93t
+1k5r/1p1r1ppp/P1p1q3/2N1p3/1Q6/3n4/1P3PPP/3R2K1 w - - 0 26,Nxd3,Rxd3,1.6411,middlegame,Vienna Game Anderssen,https://www.chess.com/game/live/185548839320
+4kb1r/1p1b1ppp/p2p4/3P4/4q3/1P1B2Q1/P4PPP/2R3K1 b k - 0 19,Qxd3,Qxd5,1.626,middlegame,Sicilian Defense Open,https://www.chess.com/game/live/187848243664
+4r1k1/Qp3ppp/2p1b3/8/4P3/2PK1q2/P4B2/R3R3 w - - 0 24,Re3,Kc2,1.6248,middlegame,Sicilian Defense Smith,https://www.chess.com/game/live/187102004304
+3r2k1/p4pp1/6n1/5b2/2P4P/PP1r1NB1/1K3PP1/4R3 b - - 0 37,Rb8,f6,1.6203,middlegame,Indian Game,https://www.chess.com/game/live/185776997728
+3rr1k1/p1p2pbp/1p2q1p1/3B1R2/2P3P1/2NQp2P/PP4K1/7R b - - 2 26,Rxd5,gxf5,1.5971,middlegame,"Queen's Pawn, Mengarini Attack",https://lichess.org/game/2zBgwPRl
+r1b3R1/pp2pQ2/1q4pk/n1pp2p1/3PP3/1Pb1P3/2P3PP/R5K1 b - - 0 19,cxd4,Qf6,1.5603,middlegame,Sicilian Defense,https://www.chess.com/game/live/187412225884
+Qnk1r3/1p2q1r1/PPp5/2Pp1p2/3P1b2/5b2/1BR1BPPp/3R3K w - - 0 30,Bxf3,Qxb7+,1.5527,middlegame,Scandinavian Defense Mieses,https://www.chess.com/game/live/184278618988
+2kr3r/pp1qbpQp/8/8/6n1/8/PP3PPP/RNB1R1K1 w - - 1 15,Rxe7,Qc3+,1.5398,middlegame,Sicilian Defense Smith,https://www.chess.com/game/live/185196175602
+r2r3k/1p1nNpbp/p2Rb1p1/8/4PP2/2P5/PP2B1PP/3R2K1 b - - 0 20,f5,Bf8,1.5335,middlegame,Sicilian Defense Open,https://www.chess.com/game/live/184631665082
+r2q1r2/3knP2/2p3BQ/pp1b2B1/8/8/PPP2PP1/3R2K1 w - - 3 28,Bf5+,Re1,1.5193,middlegame,Caro Kann Defense,https://www.chess.com/game/live/186624605330
+2r1kb1r/1p1b1ppp/p2p4/3P4/1q2N3/1P4Q1/P3BPPP/2R1R1K1 b k - 0 17,Qxe4,Rxc1,1.5139,middlegame,Sicilian Defense Open,https://www.chess.com/game/live/187848243664
+1r4k1/p4pp1/6n1/5b2/1PP4P/P2r1NB1/1K3PP1/4R3 b - - 0 38,Be6,Rc8,1.5027,middlegame,Indian Game,https://www.chess.com/game/live/185776997728
+r5k1/pp1n1rp1/2p1p2R/2qP4/8/2B2NQ1/PP3KP1/R7 w - - 1 25,Ke1,Kf1,1.4949,middlegame,Caro Kann Defense,https://www.chess.com/game/live/185713461564
+4rr1k/6pp/p4n2/1p3QBb/1q5P/1B3PR1/PPP5/2KR4 b - - 0 25,Ng4,Ne4,1.4875,middlegame,Sicilian Defense Open,https://www.chess.com/game/live/186616806304
+r5k1/pp1n1rp1/2p4R/3p4/8/2B1qNQ1/PP4P1/R4K2 w - - 0 27,Re1,Rh3,1.477,middlegame,Caro Kann Defense,https://www.chess.com/game/live/185713461564
+rnb1k1nr/ppp2ppp/3b2q1/8/3Pp3/2N2N2/PPP1BPPP/R1BQ1RK1 w kq - 0 8,Bd3,Re1,1.4508,opening,Scandinavian Defense Mieses,https://www.chess.com/game/live/185500349964
+r5rk/1pq1pp2/p2p1nPb/2p3N1/2P5/1P6/PB1PQP2/1R2R1K1 b - - 4 23,Bxg5,e5,1.4258,middlegame,Sicilian Defense,https://www.chess.com/game/live/184363612096
+2kr1b1r/ppp1pppp/8/5q1b/1n1P4/2N1BN2/PP2BPPP/R2Q1RK1 w - - 4 14,Bd3,Qa4,1.422,middlegame,Pirc Defense,https://www.chess.com/game/live/184929063118
+r4rk1/p1p3bp/1pQ3p1/2n2pB1/2b5/2N2N1q/PP6/1BK2RR1 w - - 0 23,Bxf5,Re1,1.4154,middlegame,Pirc Defense,https://www.chess.com/game/live/185717007224
+8/pp4pR/5pk1/3pp3/2q5/2P1R2P/P2B1PP1/6K1 w - - 6 33,Rh4,Rh8,1.3992,middlegame,Sicilian Defense Smith,https://www.chess.com/game/live/184834302982
+1b1Nr1k1/1b5p/6p1/p4p2/P1p1nP2/2P2BPP/1Pn4N/1R1R2K1 b - - 0 38,Nxg3,Ba7+,1.3957,middlegame,Indian Game East,https://www.chess.com/game/live/184580354112
+r5k1/5pbp/pq2p1p1/4P1P1/1n1P4/5Q1P/1P3P2/R3R1K1 b - - 1 28,Nc2,Nd5,1.3906,middlegame,Sicilian Defense OKelly,https://www.chess.com/game/live/184836704426
+r1bq1rk1/pp3ppp/3bpn2/4n3/3N4/3B4/PPP2PPP/RNBQR1K1 b - - 2 10,Qc7,Neg4,1.3895,opening,Sicilian Defense,https://lichess.org/game/KrZD2EYi
+8/ppp5/3k3K/2RP1rP1/8/P7/1P6/8 w - - 3 33,g6,Rc2,1.3808,endgame,Scotch Game Scotch,https://www.chess.com/game/live/173863445144
+r2q1rk1/2p2ppp/p2p1P2/1p6/8/2Q1N2B/PPP1nP1P/2KR2R1 w - - 1 19,Kb1,Kd2,1.3664,middlegame,Philidor Defense,https://www.chess.com/game/live/187410744268
+2kr4/4bp2/p2p1r2/qppNp3/3nP3/4BBNP/PP1R1KP1/5R2 b - - 2 28,Ne6,Rxf3+,1.3524,middlegame,Sicilian Defense Bowdler,https://www.chess.com/game/live/185600982234
+8/5p2/p2qkr2/1pp1pN2/4P3/4B1KP/PP4P1/5R2 b - - 1 38,Qb8,Qd3,1.3503,middlegame,Sicilian Defense Bowdler,https://www.chess.com/game/live/185600982234
+r2qk2r/pp2b1pp/3p1n2/2p1p1B1/4P3/2NQ4/PPP2PPP/R4RK1 w kq - 2 12,Nd5,Bxf6,1.334,opening,Scotch,https://www.chess.com/game/live/174156826380
+1r3rk1/p1pb1p2/3p1Q1p/5Ppq/4P3/6R1/PPP5/1K4R1 w - - 0 25,Qe7,Rxg5+,1.3207,middlegame,Scotch,https://www.chess.com/game/live/184522218184
+r3r1k1/pp1q1pp1/5p1p/3p4/5B2/b2QP3/5PPP/1R3RK1 b - - 2 19,Rac8,Bc5,1.3122,middlegame,Old Benoni Defense,https://www.chess.com/game/live/187484436956
+rnb4r/ppR2ppp/4k3/3N4/5B2/5N2/Pq2PKPP/5B1R w - - 1 12,Ne7,Kg3,1.2779,opening,Englund Gambit,https://www.chess.com/game/live/173992288370
+2rr1k2/p1p1qp2/1p6/5Q2/2P1p2P/4P1P1/Pb3P2/3R1RK1 b - - 1 23,Ke8,Qe5,1.2723,middlegame,Kings Indian Defense,https://www.chess.com/game/live/173996509400
+8/8/3kp2Q/6p1/5pP1/5K1P/3q4/8 b - - 3 73,Kd5,Qd3+,1.2556,middlegame,Sicilian Defense Canal,https://www.chess.com/game/live/187716417064
+r1bq1r2/pp2p1k1/2np1npp/6N1/4P3/2PB1P2/PP1Q2P1/RN2K2R w KQ - 1 15,Bc4,Nh7,1.2414,middlegame,Sicilian Defense Smith,https://www.chess.com/game/live/186428555682
